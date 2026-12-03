@@ -1,4 +1,4 @@
-/** Public personal navigation data (cache-bust 20261112a). Internal URLs use obf1: scramble. */
+/** Public personal navigation data (cache-bust 20261203a). Internal URLs use obf1: scramble. */
 window.NAV_DATA = {
   "title": "Carlos' Navigator",
   "groups": [
@@ -470,6 +470,11 @@ window.NAV_DATA = {
         {
           "name": "长桥",
           "url": "https://longbridge.com/hk/zh-CN/",
+          "logo": "assets/logos/longbridge.jpg"
+        },
+        {
+          "name": "长桥自选",
+          "url": "https://longbridge.com/zh-CN/watchlist?channel=OWNN00070",
           "logo": "assets/logos/longbridge.jpg"
         },
         {
