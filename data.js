@@ -1,4 +1,4 @@
-/** Public personal navigation data (cache-bust 20261207a). Internal URLs use obf1: scramble. */
+/** Public personal navigation data (cache-bust 20261207b). Internal URLs use obf1: scramble. */
 window.NAV_DATA = {
   "title": "Carlos' Navigator",
   "groups": [
@@ -1386,6 +1386,11 @@ window.NAV_DATA = {
           "name": "Work Record",
           "url": "https://github.com/carloscn/workrecord",
           "logo": "assets/logos/github.png"
+        },
+        {
+          "name": "GitLab 主页",
+          "url": "https://gitlab.com/carloscn",
+          "logo": "assets/logos/gitlab.webp"
         }
       ]
     },
