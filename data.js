@@ -1,4 +1,4 @@
-/** Public personal navigation data (cache-bust 20261203a). Internal URLs use obf1: scramble. */
+/** Public personal navigation data (cache-bust 20261207a). Internal URLs use obf1: scramble. */
 window.NAV_DATA = {
   "title": "Carlos' Navigator",
   "groups": [
@@ -846,6 +846,11 @@ window.NAV_DATA = {
           "name": "Claude Code",
           "url": "https://claude.ai/code",
           "logo": "assets/logos/claude_code.png"
+        },
+        {
+          "name": "DeepSeek API 用量",
+          "url": "https://platform.deepseek.com/usage",
+          "logo": ""
         },
         {
           "name": "Yahoo Mail",
