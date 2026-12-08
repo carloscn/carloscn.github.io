@@ -1,4 +1,4 @@
-/** Public personal navigation data (cache-bust 20261207b). Internal URLs use obf1: scramble. */
+/** Public personal navigation data (cache-bust 20261208a). Internal URLs use obf1: scramble. */
 window.NAV_DATA = {
   "title": "Carlos' Navigator",
   "groups": [
@@ -108,9 +108,9 @@ window.NAV_DATA = {
           "logo": "assets/logos/yr.webp"
         },
         {
-          "name": "iCloud Notes",
-          "url": "https://www.icloud.com.cn/notes/",
-          "logo": "assets/logos/icloud_note.jpg"
+          "name": "GitLab",
+          "url": "https://gitlab.com/dashboard/projects/personal",
+          "logo": "assets/logos/gitlab.png"
         },
         {
           "name": "GitHub",
