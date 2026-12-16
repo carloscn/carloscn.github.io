@@ -1,4 +1,4 @@
-/** Public personal navigation data (cache-bust 20261208a). Internal URLs use obf1: scramble. */
+/** Public personal navigation data (cache-bust 20261216a). Internal URLs use obf1: scramble. */
 window.NAV_DATA = {
   "title": "Carlos' Navigator",
   "groups": [
@@ -341,6 +341,11 @@ window.NAV_DATA = {
           "name": "HSBC HK",
           "url": "https://www.hsbc.com.hk/",
           "logo": "assets/logos/hsbc_hk.png"
+        },
+        {
+          "name": "信银国际 inMotion",
+          "url": "https://ibanking.cncbinternational.com/ibanking/login/index?lang=Big5&sPPB=0",
+          "logo": ""
         },
         {
           "name": "西班牙税务",
