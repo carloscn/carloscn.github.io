@@ -1,4 +1,4 @@
-/** Public personal navigation data (cache-bust 20261216a). Internal URLs use obf1: scramble. */
+/** Public personal navigation data (cache-bust 20261220a). Internal URLs use obf1: scramble. */
 window.NAV_DATA = {
   "title": "Carlos' Navigator",
   "groups": [
@@ -1450,6 +1450,11 @@ window.NAV_DATA = {
         {
           "name": "西语总文件夹",
           "url": "obf1:CxpZHhJMAkRTEQdbC08RQgRQDwsDDQ4bAg9FChhIQQcZQQ9SER0CXwclXAJkBiNaISMCWlNlAiVPGCpPSycCAj9vWgYEZS5AXBteHlwSXwJBBjFBBw8d",
+          "logo": ""
+        },
+        {
+          "name": "数字人",
+          "url": "https://www.nuancelabs.ai/",
           "logo": ""
         }
       ]
